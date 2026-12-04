@@ -122,13 +122,13 @@ const CONCERTS_DATA = [
   {"date":"2026-12-12","artist":"Queensryche","support":"Ambush*","city":"Karlsruhe","country":"Germany","venue":"Schwarzwaldhalle The Hard Circle Fest","tour":"Europe 2026","ticketUrl":"https://the-hard-circle.com/"},
 
   // === COMEBACK KID - CHOSEN HELL EURO TOUR 2027 ===
-  {"date":"2027-01-14","artist":"Comeback Kid","support":"Haywire, Whispers, Speedway","city":"Münster","country":"Germany","venue":"Sputnikcafe (Warm Up Show)","tour":"Chosen Hell Euro Tour 2027","ticketUrl":"https://lnk.to/CBK-MUENSTER27"},
+  {"date":"2027-01-14","artist":"Comeback Kid","support":"Haywire, Whispers, Speedway","city":"Münster","country":"Germany","venue":"Sputnikcafe (Warm Up Show)","tour":"Chosen Hell Euro Tour 2027","ticketUrl":"","soldOut":true},
   {"date":"2027-01-15","artist":"Comeback Kid","support":"Haywire, Whispers, Speedway","city":"Karlsruhe","country":"Germany","venue":"Substage","tour":"Chosen Hell Euro Tour 2027","ticketUrl":"https://lnk.to/CBK-KARLSRUHE27"},
   {"date":"2027-01-16","artist":"Comeback Kid","support":"Haywire, Whispers, Speedway","city":"Lyon","country":"France","venue":"La Rayonne","tour":"Chosen Hell Euro Tour 2027","ticketUrl":"https://lnk.to/CBK-LYON27"},
   {"date":"2027-01-17","artist":"Comeback Kid","support":"Haywire, Whispers, Speedway","city":"Toulouse","country":"France","venue":"Bascala","tour":"Chosen Hell Euro Tour 2027","ticketUrl":"https://lnk.to/CBK-TOULOUSE27"},
   {"date":"2027-01-18","artist":"Comeback Kid","support":"Haywire, Whispers, Speedway","city":"Nantes","country":"France","venue":"Warehouse","tour":"Chosen Hell Euro Tour 2027","ticketUrl":"https://lnk.to/CBK-NANTES27"},
   {"date":"2027-01-19","artist":"Comeback Kid","support":"Haywire, Whispers, Speedway","city":"Paris","country":"France","venue":"Trabendo","tour":"Chosen Hell Euro Tour 2027","ticketUrl":"https://lnk.to/CBK-PARIS27"},
-  {"date":"2027-01-20","artist":"Comeback Kid","support":"Haywire, Whispers, Speedway","city":"Antwerp","country":"Belgium","venue":"Trix","tour":"Chosen Hell Euro Tour 2027","ticketUrl":"https://lnk.to/CBK-ANTWERP27"},
+  {"date":"2027-01-20","artist":"Comeback Kid","support":"Haywire, Whispers, Speedway","city":"Antwerp","country":"Belgium","venue":"Trix","tour":"Chosen Hell Euro Tour 2027","ticketUrl":"","soldOut":true},
   {"date":"2027-01-21","artist":"Comeback Kid","support":"Haywire, Whispers, Speedway","city":"Nijmegen","country":"Netherlands","venue":"Doornroosje","tour":"Chosen Hell Euro Tour 2027","ticketUrl":"https://lnk.to/CBK-NIJMEGEN27"},
   {"date":"2027-01-22","artist":"Comeback Kid","support":"Haywire, Whispers, Speedway","city":"Cologne","country":"Germany","venue":"Essigfabrik","tour":"Chosen Hell Euro Tour 2027","ticketUrl":"https://lnk.to/CBK-COLOGNE27"},
   {"date":"2027-01-23","artist":"Comeback Kid","support":"Haywire, Whispers, Speedway","city":"Hamburg","country":"Germany","venue":"Gruenspan","tour":"Chosen Hell Euro Tour 2027","ticketUrl":"https://lnk.to/CBK-HAMBURG27"},
