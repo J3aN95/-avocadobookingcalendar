@@ -435,6 +435,14 @@ const CONCERTS_DATA = [
   {"date":"2027-05-28","artist":"No Cure & Psycho-Frame","support":"Gates To Hell, Boltcutter","city":"Antwerp","country":"Belgium","venue":"Zappa","tour":"DARK SALVATION THROUGH EUROPE 2027","ticketUrl":"https://lnk.to/DARKSALVATION-Antwerp"},
   {"date":"2027-05-29","artist":"No Cure & Psycho-Frame","support":"Gates To Hell, Boltcutter","city":"Utrecht","country":"Netherlands","venue":"De Helling","tour":"DARK SALVATION THROUGH EUROPE 2027","ticketUrl":"https://lnk.to/DARKSALVATION-Utrecht"},
 
+  // === THE AMITY AFFLICTION SUMMER 2027 - EUROE SUMMER 2027 ===
+  {"date":"2027-06-01","artist":"The Amity Affliction Summer 2027","support":"","city":"Nijmegen","country":"Netherlands","venue":"Doornroosje","tour":"Euroe Summer 2027","ticketUrl":"https://lnk.to/TAA-NIJMEGEN27"},
+  {"date":"2027-06-02","artist":"The Amity Affliction Summer 2027","support":"","city":"Lille","country":"France","venue":"Black Lab","tour":"Euroe Summer 2027","ticketUrl":"https://lnk.to/TAA-LILLE27"},
+  {"date":"2027-06-11","artist":"The Amity Affliction Summer 2027","support":"","city":"Wörgl","country":"Austria","venue":"Komma","tour":"Euroe Summer 2027","ticketUrl":"https://lnk.to/TAA-WOERGL27"},
+  {"date":"2027-06-16","artist":"The Amity Affliction Summer 2027","support":"","city":"Rostock","country":"Germany","venue":"Mau Club","tour":"Euroe Summer 2027","ticketUrl":"https://lnk.to/TAA-ROSTOCK27"},
+  {"date":"2027-06-17","artist":"The Amity Affliction Summer 2027","support":"","city":"Hamburg","country":"Germany","venue":"Knust","tour":"Euroe Summer 2027","ticketUrl":"https://lnk.to/TAA-HAMBURG27"},
+  {"date":"2027-06-21","artist":"The Amity Affliction Summer 2027","support":"","city":"Dornbirn","country":"Austria","venue":"Conrad Sohm","tour":"Euroe Summer 2027","ticketUrl":"https://lnk.to/TAA-DORNBIRN27"},
+
 ];
 
 const CITY_COORDS = {
@@ -464,6 +472,7 @@ const CITY_COORDS = {
   "Copenhagen": [55.68, 12.57],
   "Cork": [51.9, -8.47],
   "Dordrecht": [51.81, 4.67],
+  "Dornbirn": [47.41, 9.74],
   "Dortmund": [51.51, 7.47],
   "Dublin": [53.35, -6.26],
   "Dürer Kert": [47.46, 19.06],
@@ -494,6 +503,7 @@ const CITY_COORDS = {
   "Lausanne": [46.52, 6.63],
   "Leeds": [53.8, -1.55],
   "Leipzig": [51.34, 12.37],
+  "Lille": [50.64, 3.06],
   "London": [51.51, -0.13],
   "Lucerne": [47.05, 8.31],
   "Lyon": [45.76, 4.84],
@@ -534,6 +544,7 @@ const CITY_COORDS = {
   "Vitoria-Gasteiz": [42.85, -2.66],
   "Warsaw": [52.23, 21.01],
   "Wiesbaden": [50.08, 8.24],
+  "Wörgl": [47.49, 12.06],
   "Zaklete Rewiry": [51.09, 17.07],
   "Zurich": [47.38, 8.54],
 };
@@ -546,16 +557,17 @@ const TOUR_IMAGES = [
   {"artist":"Ministry","tour":"HATE TO GO - GOODBYE EUROPE 2027","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/Ministry Euro27_Banner_604d0ecd6e2ee7a36bc07c4a685f062b.jpg"},
   {"artist":"PeelingFlesh","tour":"European Tour 2027","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/PF-EU-Banner_261204_9ec436438385df3c86fdaa3704114ce7.jpeg"},
   {"artist":"Spite | Emmure","tour":"New World Killer EU/UK Tour","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/SpiteEmmure-Banner_ee4d51c3dc2812ab39a0c1c86d54333e.jpg"},
-  {"artist":"Viscera","tour":"\"Hunting Season\" UK Tour 2027","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/Viscera-UK2027-HEADER_84f5abb82a951ddee97225a86a2f349e.jpeg"},
+  {"artist":"UnityTX & Diamond Construct support to Ocean Grove","tour":"Ocean Grove UK/EU Tour 2027","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/OceanGrove_EUxUK_OSD_Header_NoDates_19c41b3ec4accc0f0e82a0e758469c38.jpeg"},
   {"artist":"Boundaries","tour":"Yearning The Unbeautiful After Tour Europe 2027","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/ALL DATES HEADER - BOUNDARIES - EU_UK_2e2028b0eff349c1468aa674aad02b97.jpeg"},
   {"artist":"EU Headline Shows 2027","tour":"Fallujah","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/Fallujah-Headline2027-HEADER_11eda0d4f299efe36bd3b83aeadf7e7a.jpeg"},
   {"artist":"I Hate Elephants Sitting On Children","tour":"I Hate Elephants Sitting On Children","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/ihesoc_Banner_e6e2e2e28cdc26b98b657f70a995dfb9.jpeg"},
   {"artist":"Lost Society | Hokka","tour":"Miseria Is A State Of Mind 2027","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/LostSociety-HOKKA_Banner_72e42a750dc251bd1d21839ac30cd208.jpg"},
   {"artist":"No Cure & Psycho-Frame","tour":"DARK SALVATION THROUGH EUROPE 2027","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/NO CURE - DARK SALVATION HEADER_42c1fc3e766380857dc02282662a76b0.jpeg"},
   {"artist":"Revocation","tour":"20 Years Of Torment EU/UK Tour","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/Revocation-27-Header_1aaa954bce3ffc545fcb7bd81beaac65.jpeg"},
+  {"artist":"The Amity Affliction Summer 2027","tour":"Euroe Summer 2027","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/TAA_summer27_header_28b8874b41fccefe10d263f75c1a6e3c.jpeg"},
+  {"artist":"Viscera","tour":"\"Hunting Season\" UK Tour 2027","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/Viscera-UK2027-HEADER_84f5abb82a951ddee97225a86a2f349e.jpeg"},
   {"artist":"Comeback Kid","tour":"Chosen Hell Euro Tour 2027","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/CBK_ChosenHell-EU2027_Header_d242e57fada037ea0f59a29d5dfbea46.jpg"},
   {"artist":"Ingested","tour":"20th Anniversary EU/UK Tour 2027","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/Ingested_20thAnniversary_Header_47a0d6ab5948aecf63bca85c428e4751.jpeg"},
   {"artist":"Love Is Noise","tour":"European Tour 2027","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/LoveIsNoise-27-header_11229cfb0180faba00a9bda7d35bff7c.jpeg"},
   {"artist":"Signs Of The Swarm","tour":"European Tour 2027","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/SOTS-EU27-Header-261022_5688210c70980b04366eab1704a65ddb.jpeg"},
-  {"artist":"UnityTX & Diamond Construct support to Ocean Grove","tour":"Ocean Grove UK/EU Tour 2027","imageUrl":"https://www.avocadobooking.com/avocms/cache/com_zoo/images/OceanGrove_EUxUK_OSD_Header_NoDates_19c41b3ec4accc0f0e82a0e758469c38.jpeg"},
 ];
